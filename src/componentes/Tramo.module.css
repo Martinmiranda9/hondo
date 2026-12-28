@@ -1,0 +1,18 @@
+.tramo { height: 185vh; position: relative; }
+.tramo[data-escena='lote'] { height: 320vh; }
+.tramo[data-escena='cierre'] { height: 210vh; }
+.tramo[data-tinta='clara'] { color: #fff; }
+.fijo {
+  position: sticky; top: 0; height: 100svh;
+  padding: clamp(88px, 13vh, 150px) max(5vw, 18px) max(28px, 5vh);
+  display: flex; flex-direction: column; justify-content: center;
+}
+.arriba { justify-content: flex-start; }
+@media (max-width: 760px) { .fijo { justify-content: flex-start; } }
+
+/* Sin JavaScript, sin WebGL o mientras carga: fondos simples con el mismo contraste. */
+.tramo[data-escena='lote'], .tramo[data-escena='bolsa'] { background: linear-gradient(#8fc3da, #e9efdc 70%, #6f9a45 70%); background-size: 100% 100vh; }
+.tramo[data-escena='corte'] { background: #14301c; }
+.tramo[data-escena='mapa'] { background: #1f3a1c; }
+.tramo[data-escena='cierre'] { background: linear-gradient(#a9d3e4 50%, #234a20 80%); }
+:global(html[data-escena-lista]) .tramo { background: none; }

@@ -1,0 +1,7 @@
+.cierre { margin-top: auto; align-self: center; text-align: center; color: #fff; }
+.cierre h2 { font-size: clamp(30px, 3.6vw, 54px); text-wrap: balance; }
+.cierre a { background: #fff; color: var(--monte); }
+.pie { background: var(--monte); color: #fff; padding: 44px max(5vw, 18px); display: flex; flex-wrap: wrap; gap: 12px 40px; justify-content: space-between; position: relative; }
+.pie p { margin: 0; max-width: none; }
+.pie a { color: inherit; }
+@media (max-width: 760px) { .pie { padding-right: 64px; } }

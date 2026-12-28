@@ -1,0 +1,9 @@
+.aviso { background: var(--lote); color: #fff; clip-path: inset(0 var(--margen, 0px) round var(--margen, 0px)); padding: clamp(80px, 12vw, 170px) max(5vw, 18px); position: relative; }
+.curvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+.dos { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 400px); gap: clamp(36px, 7vw, 120px); align-items: center; max-width: 1240px; margin: auto; position: relative; }
+.telefono { background: var(--monte); border-radius: 44px; padding: 12px; width: 100%; max-width: 390px; justify-self: center; }
+.clima { list-style: none; margin: 28px 0 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); max-width: 460px; text-align: center; font-size: 15px; }
+.clima li { padding: 12px 4px; display: grid; gap: 6px; justify-items: center; border-radius: 6px; }
+.clima svg { width: 34px; height: 34px; }
+.clima .elegido { background: #fff; color: var(--monte); font-weight: 700; }
+@media (max-width: 860px) { .dos { grid-template-columns: minmax(0, 1fr); } }
